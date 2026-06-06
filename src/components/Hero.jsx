@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
-import profilePic from '../assets/ganteng.jpeg';
+import profilePic from '../assets/GANTENG.jpeg';
 
 function Hero() {
   const [skill, setSkill] = useState('JavaScript');
